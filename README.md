@@ -1,5 +1,4 @@
 ### hi there, i'm andrew
-building cool stuff thats fun.
 
 <img src="https://raw.githubusercontent.com/egonelbre/gophers/refs/heads/master/.thumb/animation/gopher-dance-long.gif" align="right" width="150" alt="dancing gopher" />
 
